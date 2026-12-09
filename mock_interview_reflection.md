@@ -1,9 +1,13 @@
 # Mock Interview Reflection
 
 **Candidate:** Brenda Suya Nangabo
+
 **Interviewer:** Leshao Caleb (classmate, PLP Data Analytics cohort)
+
 **Date:** 8 December 2026
+
 **Length:** about 20 minutes
+
 **Format:** a mock panel interview for a junior data analyst role (Presidential Digital Talent Programme, Data Analytics stream). Caleb asked the questions and gave me feedback at the end.
 
 ## Questions I was asked
